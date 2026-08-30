@@ -1,5 +1,6 @@
 import { siteConfig } from "../config/content";
 import Script from "next/script";
+import Image from "next/image";
 export default function Home() {
   return (
     <>
@@ -7,7 +8,10 @@ export default function Home() {
       <main className="container">
       {/* Header */}
       <header className="header">
-        <div className="logo">{siteConfig.name}</div>
+        <div className="logo" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '12px' }}>
+          <Image src="/logo.svg" alt="Flavoland Logo" width={48} height={48} priority />
+          <span>{siteConfig.name}</span>
+        </div>
       </header>
 
       {/* Hero Section */}
