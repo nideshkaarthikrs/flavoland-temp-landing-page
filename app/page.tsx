@@ -8,9 +8,9 @@ export default function Home() {
       <main className="container">
       {/* Header */}
       <header className="header">
-        <div className="logo" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '12px' }}>
-          <Image src="/logo.svg" alt="Flavoland Logo" width={48} height={48} priority />
-          <span>{siteConfig.name}</span>
+        <div className="logo" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '2px' }}>
+          <Image src="/logo.svg" alt="Flavoland Logo" width={42} height={42} priority />
+          <span>lavoland</span>
         </div>
       </header>
 
